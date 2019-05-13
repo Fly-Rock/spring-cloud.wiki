@@ -1,17 +1,17 @@
 
 
-## 基础入门学习文章
+### 基础入门学习文章
 https://juejin.im/user/5904c637b123db3ee479d923/posts
 
 文章学习相关git代码地址：https://github.com/dyc87112/SpringCloud-Learning
-## 书籍：入门书籍查阅2本
+### 书籍：入门书籍查阅2本
 
 Spring Cloud微服务实战
 重新定义Spring Cloud实战
 
 可以先看：Spring Cloud微服务实战
 
-## 官方中文网站
+## 官方中文网
 https://springcloud.cc/
 
 ## 核心组件学习，后期一人一个注重研究分享
