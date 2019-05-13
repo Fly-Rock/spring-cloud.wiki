@@ -1,24 +1,26 @@
 
 
-1.基础入门学习文章
+## 基础入门学习文章
 https://juejin.im/user/5904c637b123db3ee479d923/posts
 
 文章学习相关git代码地址：https://github.com/dyc87112/SpringCloud-Learning
-2.书籍：入门书籍查阅2本
+## 书籍：入门书籍查阅2本
 
 Spring Cloud微服务实战
 重新定义Spring Cloud实战
 
 可以先看：Spring Cloud微服务实战
 
-3.官方中文网站
+## 官方中文网站
 https://springcloud.cc/
 
-4.核心组件学习，后期一人一个注重研究分享
+## 核心组件学习，后期一人一个注重研究分享
 
+“
 Eureka 服务发现
 Ribbon，Feign 负载
 Hystrix 熔断
 Gateway
 Config
 分布式跟踪：SpringCloud Sleuth，Zipkin
+”
