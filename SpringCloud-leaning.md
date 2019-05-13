@@ -16,8 +16,8 @@ https://juejin.im/user/5904c637b123db3ee479d923/posts
  下载链接：https://pan.baidu.com/s/1raMdmaFLPAy8YE7WGCB3hw  密码:xj3a
 
 ### 官方中文网
-  https://springcloud.cc/
-  基础文档：https://springcloud.cc/spring-cloud-dalston.html#netflix-hystrix-starter
+  * https://springcloud.cc/
+  * 基础文档：https://springcloud.cc/spring-cloud-dalston.html#netflix-hystrix-starter
 ### 核心组件学习，后期一人一个注重研究分享
 
  * Eureka 服务发现
