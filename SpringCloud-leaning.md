@@ -10,6 +10,7 @@ https://juejin.im/user/5904c637b123db3ee479d923/posts
  + 重新定义Spring Cloud实战
 
  ps:可以先看：Spring Cloud微服务实战
+ 下载链接：https://pan.baidu.com/s/1raMdmaFLPAy8YE7WGCB3hw  密码:xj3a
 
 ### 官方中文网
   https://springcloud.cc/
