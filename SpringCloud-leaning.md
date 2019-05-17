@@ -1,7 +1,7 @@
 
 
 ### 基础入门学习文章
-https://juejin.im/user/5904c637b123db3ee479d923/posts
+http://blog.didispace.com/spring-cloud-learning/
 
 文章学习相关git代码地址：https://github.com/dyc87112/SpringCloud-Learning
 
